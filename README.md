@@ -19,7 +19,7 @@ I build web and mobile apps with **React**, **React Native**, and **TypeScript**
 <br />
 
 > 🎯 Building a dating app in React Native — *The Inside Scoop*  
-> 📄 [CV](https://smitvalture.in) · 💼 [Smiridhdhi InfoTech](https://www.smiridhdhi.in/) — web, app & IT consulting · [Get in touch](https://www.smiridhdhi.in/contact)  
+> 🌐 [Portfolio](https://smitvalture.in) · 📄 [CV](https://smitvalture.in/cv) · 💼 [Smiridhdhi InfoTech](https://www.smiridhdhi.in/) — web, app & IT consulting · [Get in touch](https://www.smiridhdhi.in/contact)  
 > 🤝 Open to collaboration and new opportunities
 
 </div>
@@ -89,7 +89,8 @@ I build web and mobile apps with **React**, **React Native**, and **TypeScript**
 
 ### 🔗 Connect
 
-[![CV](https://img.shields.io/badge/CV-21262d?style=flat-square&logo=link&logoColor=58a6ff&labelColor=21262d)](https://smitvalture.in)
+[![Portfolio](https://img.shields.io/badge/Portfolio-21262d?style=flat-square&logo=link&logoColor=58a6ff&labelColor=21262d)](https://smitvalture.in)
+[![CV](https://img.shields.io/badge/CV-21262d?style=flat-square&logo=readdotcv&logoColor=58a6ff&labelColor=21262d)](https://smitvalture.in/cv)
 [![Smiridhdhi InfoTech](https://img.shields.io/badge/Freelancing-21262d?style=flat-square&logo=google-chrome&logoColor=58a6ff&labelColor=21262d)](https://www.smiridhdhi.in/)
 [![Contact](https://img.shields.io/badge/Contact-21262d?style=flat-square&logo=maildotru&logoColor=58a6ff&labelColor=21262d)](https://www.smiridhdhi.in/contact)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-21262d?style=flat-square&logo=linkedin&logoColor=58a6ff&labelColor=21262d)](https://www.linkedin.com/in/smit-valture)
