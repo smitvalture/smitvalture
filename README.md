@@ -64,7 +64,7 @@ I build web and mobile apps with **React**, **React Native**, and **TypeScript**
 
 ### 🎵 Now playing
 
-[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31oijfcta7zm4hcwgqluvffnidva&cover_image=true&theme=default&show_offline=true&background_color=0d1117&bar_color=1db954&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31oijfcta7zm4hcwgqluvffnidva)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31oijfcta7zm4hcwgqluvffnidva&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true&profanity=true&hide_remaster=true&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=31oijfcta7zm4hcwgqluvffnidva&redirect=true)
 
 </div>
 
